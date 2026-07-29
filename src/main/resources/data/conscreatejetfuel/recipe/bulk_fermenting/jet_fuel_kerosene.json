@@ -1,0 +1,31 @@
+{
+  "type": "createdieselgenerators:bulk_fermenting",
+  "ingredients": [
+    {
+      "type": "fluid_stack",
+      "fluid": "conscreatejetfuel:kerosene",
+      "amount": 250
+    },
+    {
+      "type": "fluid_stack",
+      "fluid": "conscreatejetfuel:hydrogen",
+      "amount": 250
+    }
+  ],
+  "heat_requirement": "heated",
+  "processing_time": 400,
+  "results": [
+    {
+      "id": "conscreatejetfuel:jet_fuel",
+      "amount": 250
+    },
+    {
+      "id": "conscreatejetfuel:sulfur_clump"
+    },
+    {
+      "chance": 0.25,
+      "id": "conscreatejetfuel:sulfur_clump",
+      "count": 2
+    }
+  ]
+}

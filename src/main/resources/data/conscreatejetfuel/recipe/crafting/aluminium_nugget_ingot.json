@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "conscreatejetfuel:aluminium_ingot"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "conscreatejetfuel:aluminium_nugget"
+  }
+}

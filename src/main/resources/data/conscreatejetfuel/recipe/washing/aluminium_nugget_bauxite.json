@@ -1,0 +1,19 @@
+{
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "item": "conscreatejetfuel:bauxite_clump"
+    }
+  ],
+  "results": [
+    {
+      "id": "conscreatejetfuel:aluminium_nugget",
+      "count": 9
+    },
+    {
+      "chance": 0.5,
+      "id": "conscreatejetfuel:aluminium_nugget",
+      "count": 3
+    }
+  ]
+}

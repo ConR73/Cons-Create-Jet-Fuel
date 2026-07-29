@@ -1,0 +1,25 @@
+{
+  "item.conscreatejetfuel.aluminium_ingot": "Aluminum Ingot",
+  "item.conscreatejetfuel.aluminium_nugget": "Aluminum Nugget",
+  "item.conscreatejetfuel.aluminium_plate": "Aluminum Plate",
+  "item.conscreatejetfuel.bauxite_clump": "Bauxite Clump",
+  "item.conscreatejetfuel.saltpeter": "Saltpeter",
+  "item.conscreatejetfuel.sulfur_clump": "Sulfur Clump",
+  "item.conscreatejetfuel.kerosene_bucket": "Kerosene Bucket",
+  "item.conscreatejetfuel.jet_fuel_bucket": "Jet Fuel Bucket",
+  "item.conscreatejetfuel.hydrogen_bucket": "Hydrogen Bucket",
+  "item.conscreatejetfuel.oxygen_bucket": "Oxygen Bucket",
+  "item.conscreatejetfuel.apjf_bucket": "Aluminum Processed Jet Fuel Bucket",
+
+  "block.conscreatejetfuel.aluminium_block": "Aluminum Block",
+  "block.conscreatejetfuel.bauxite_block": "Bauxite Block",
+  "block.conscreatejetfuel.bauxite_ore": "Bauxite Ore",
+  "block.conscreatejetfuel.sulfur_ore": "Sulfur Ore",
+  "block.conscreatejetfuel.deepslate_sulfur_ore": "Deepslate Sulfur Ore",
+  "creativetab.conscreatejetfuel.jetfuel_items": "Create: Jet Fuel",
+  "fluid_type.conscreatejetfuel.jet_fuel": "Jet Fuel",
+  "fluid_type.conscreatejetfuel.kerosene": "Kerosene",
+  "fluid_type.conscreatejetfuel.hydrogen": "Hydrogen",
+  "fluid_type.conscreatejetfuel.oxygen": "Oxygen",
+  "fluid_type.conscreatejetfuel.apjf": "Aluminum Processed Jet Fuel"
+}

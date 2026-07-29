@@ -1,0 +1,27 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "minecraft:gravel"
+    },
+    {
+      "type": "fluid_stack",
+      "amount": 50,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.25,
+      "id": "minecraft:flint"
+    },
+    {
+      "chance": 0.125,
+      "id": "minecraft:iron_nugget"
+    },
+    {
+      "chance": 0.05,
+      "id": "conscreatejetfuel:bauxite_clump"
+    }
+  ]
+}

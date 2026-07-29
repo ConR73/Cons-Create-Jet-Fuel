@@ -1,0 +1,18 @@
+{
+  "type": "createdieselgenerators:bulk_fermenting",
+  "ingredients": [
+    {
+      "type": "fluid_stack",
+      "fluid": "createdieselgenerators:diesel",
+      "amount": 250
+    }
+  ],
+  "heat_requirement": "heated",
+  "processing_time": 400,
+  "results": [
+    {
+      "id": "conscreatejetfuel:kerosene",
+      "amount": 250
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "item.conscreatejetfuel.aluminium_ingot": "Aluminium Ingot",
+  "item.conscreatejetfuel.aluminium_nugget": "Aluminium Nugget",
+  "item.conscreatejetfuel.aluminium_plate": "Aluminium Plate",
+  "item.conscreatejetfuel.bauxite_clump": "Bauxite Clump",
+  "item.conscreatejetfuel.saltpeter": "Saltpeter",
+  "item.conscreatejetfuel.sulfur_clump": "Sulfur Clump",
+
+  "block.conscreatejetfuel.aluminium_block": "Aluminium Block",
+  "block.conscreatejetfuel.bauxite_block": "Bauxite Block",
+  "block.conscreatejetfuel.bauxite_ore": "Bauxite Ore",
+  "block.conscreatejetfuel.sulfur_ore": "Sulfur Ore",
+  "block.conscreatejetfuel.deepslate_sulfur_ore": "Deepslate Sulfur Ore",
+
+  "creativetab.conscreatejetfuel.jetfuel_items": "Create: Jet Fuel"
+}

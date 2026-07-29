@@ -1,0 +1,15 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "conscreatejetfuel:aluminium_ingot"
+    }
+  ],
+  "processingTime": 260,
+  "results": [
+    {
+      "count": 4,
+      "id": "create:shaft"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "minecraft:charcoal"
+    },
+    {
+      "item": "minecraft:charcoal"
+    },
+    {
+      "item": "conscreatejetfuel:sulfur_clump"
+    },
+    {
+      "item": "conscreatejetfuel:saltpeter"
+    }
+  ],
+  "results": [
+    {
+      "count": 4,
+      "id": "minecraft:gunpowder"
+    }
+  ]
+}

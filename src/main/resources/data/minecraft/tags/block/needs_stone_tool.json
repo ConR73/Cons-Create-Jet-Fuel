@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "conscreatejetfuel:sulfur_ore",
+    "conscreatejetfuel:deepslate_sulfur_ore",
+    "conscreatejetfuel:aluminium_block"
+  ]
+}

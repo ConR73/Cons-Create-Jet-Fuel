@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "conscreatejetfuel:jet_fuel",
+    "conscreatejetfuel:flowing_jet_fuel"
+  ]
+}

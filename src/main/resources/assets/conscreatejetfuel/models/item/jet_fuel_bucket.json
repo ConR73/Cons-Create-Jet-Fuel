@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "conscreatejetfuel:item/jet_fuel_bucket"
+  }
+}

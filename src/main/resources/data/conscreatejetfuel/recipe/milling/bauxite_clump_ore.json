@@ -1,0 +1,19 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "item": "conscreatejetfuel:bauxite_ore"
+    }
+  ],
+  "processingTime": 60,
+  "results": [
+    {
+      "count": 2,
+      "id": "conscreatejetfuel:bauxite_clump"
+    },
+    {
+      "chance": 0.5,
+      "id": "conscreatejetfuel:bauxite_clump"
+    }
+  ]
+}

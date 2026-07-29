@@ -1,0 +1,17 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:desert",
+    "minecraft:savanna",
+    "minecraft:eroded_badlands",
+    "minecraft:badlands",
+    "minecraft:wooded_badlands",
+    "minecraft:windswept_savanna",
+    "minecraft:snowy_slopes",
+    "minecraft:snowy_taiga",
+    "minecraft:frozen_peaks",
+    "minecraft:jagged_peaks"
+  ],
+  "features": "conscreatejetfuel:sulfur_ore_placed",
+  "step": "underground_ores"
+}

@@ -1,0 +1,22 @@
+{
+  "type": "createdieselgenerators:distillation",
+  "ingredients": [
+    {
+      "type": "fluid_stack",
+      "fluid": "minecraft:water",
+      "amount": 200
+    }
+  ],
+  "heat_requirement": "superheated",
+  "processing_time": 30,
+  "results": [
+    {
+      "id": "conscreatejetfuel:hydrogen",
+      "amount": 100
+    },
+    {
+      "id": "conscreatejetfuel:oxygen",
+      "amount": 100
+    }
+  ]
+}

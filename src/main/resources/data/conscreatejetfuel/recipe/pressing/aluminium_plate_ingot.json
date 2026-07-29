@@ -1,0 +1,13 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "conscreatejetfuel:aluminium_ingot"
+    }
+  ],
+  "results": [
+    {
+      "id": "conscreatejetfuel:aluminium_plate"
+    }
+  ]
+}

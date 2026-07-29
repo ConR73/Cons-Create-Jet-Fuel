@@ -1,0 +1,5 @@
+{
+  "fluid": "conscreatejetfuel:jet_fuel",
+  "thrust_multiplier": 1.8,
+  "consumption_multiplier": 0.5
+}

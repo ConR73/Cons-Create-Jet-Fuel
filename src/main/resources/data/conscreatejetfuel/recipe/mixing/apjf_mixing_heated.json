@@ -1,0 +1,44 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "type": "fluid_stack",
+      "fluid": "conscreatejetfuel:jet_fuel",
+      "amount": 100
+    },
+    {
+      "item": "conscreatejetfuel:aluminium_nugget"
+    },
+    {
+      "item": "conscreatejetfuel:aluminium_nugget"
+    },
+    {
+      "item": "conscreatejetfuel:aluminium_nugget"
+    },
+    {
+      "item": "conscreatejetfuel:aluminium_nugget"
+    },
+    {
+      "item": "conscreatejetfuel:aluminium_nugget"
+    },
+    {
+      "item": "conscreatejetfuel:aluminium_nugget"
+    },
+    {
+      "item": "conscreatejetfuel:aluminium_nugget"
+    },
+    {
+      "item": "conscreatejetfuel:aluminium_nugget"
+    },
+    {
+      "item": "conscreatejetfuel:aluminium_nugget"
+    }
+  ],
+  "heat_requirement": "heated",
+  "results": [
+    {
+      "id": "conscreatejetfuel:apjf",
+      "amount": 100
+    }
+  ]
+}
