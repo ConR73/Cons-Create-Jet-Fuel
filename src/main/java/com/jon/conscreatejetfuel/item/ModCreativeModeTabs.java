@@ -38,6 +38,42 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.BAUXITE_ORE);
                         output.accept(ModBlocks.SULFUR_ORE);
                         output.accept(ModBlocks.DEEPSLATE_SULFUR_ORE);
+                        output.accept(ModBlocks.HAZARD_BLOCK);
+                        output.accept(ModBlocks.SULFUR_BLOCK);
+                        //grated
+                        output.accept(ModBlocks.GRATED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.LIGHT_GRAY_GRATED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.GRAY_GRATED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.BLACK_GRATED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.BROWN_GRATED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.RED_GRATED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.ORANGE_GRATED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.YELLOW_GRATED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.LIME_GRATED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.GREEN_GRATED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.CYAN_GRATED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.LIGHT_BLUE_GRATED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.BLUE_GRATED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.PURPLE_GRATED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.MAGENTA_GRATED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.PINK_GRATED_ALUMINIUM_BLOCK);
+                        //slatted
+                        output.accept(ModBlocks.SLATTED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.LIGHT_GRAY_SLATTED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.GRAY_SLATTED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.BLACK_SLATTED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.BROWN_SLATTED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.RED_SLATTED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.ORANGE_SLATTED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.YELLOW_SLATTED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.LIME_SLATTED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.GREEN_SLATTED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.CYAN_SLATTED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.LIGHT_BLUE_SLATTED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.BLUE_SLATTED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.PURPLE_SLATTED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.MAGENTA_SLATTED_ALUMINIUM_BLOCK);
+                        output.accept(ModBlocks.PINK_SLATTED_ALUMINIUM_BLOCK);
                     }).build());
 
 

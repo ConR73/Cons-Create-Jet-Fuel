@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "conscreatejetfuel:aluminium_ingot"
+  },
+  "result": {
+    "count": 2,
+    "id": "conscreatejetfuel:grated_aluminium_block"
+  }
+}

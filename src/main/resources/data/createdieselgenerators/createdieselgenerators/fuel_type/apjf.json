@@ -16,5 +16,5 @@
     "burn_rate": 0.05
   },
   "sound_pitch": 0.9,
-  "burner_multiplier": 0.6
+  "burner_multiplier": 1.8
 }

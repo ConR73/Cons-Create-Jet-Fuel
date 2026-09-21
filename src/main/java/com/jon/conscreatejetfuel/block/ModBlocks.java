@@ -2,6 +2,7 @@ package com.jon.conscreatejetfuel.block;
 
 import com.jon.conscreatejetfuel.CreateJetFuel;
 import com.jon.conscreatejetfuel.item.ModItems;
+import com.jon.conscreatejetfuel.item.custom.FuelItem;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
@@ -56,6 +57,215 @@ public class ModBlocks {
                     .strength(4f)
                     .requiresCorrectToolForDrops()
                     .sound(SoundType.STONE)
+            )
+    );
+    public static final DeferredBlock<Block> HAZARD_BLOCK = registerBlock("hazard_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(1.75f)
+                    .sound(SoundType.STONE)
+            )
+    );
+    public static final DeferredBlock<Block> SULFUR_BLOCK = registerBlock("sulfur_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2.5f)
+                    .sound(SoundType.STONE)
+            )
+    );
+
+//aluminium type blocks
+//Grated
+    public static final DeferredBlock<Block> GRATED_ALUMINIUM_BLOCK = registerBlock("grated_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> LIGHT_GRAY_GRATED_ALUMINIUM_BLOCK = registerBlock("light_gray_grated_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> GRAY_GRATED_ALUMINIUM_BLOCK = registerBlock("gray_grated_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> BLACK_GRATED_ALUMINIUM_BLOCK = registerBlock("black_grated_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> BROWN_GRATED_ALUMINIUM_BLOCK = registerBlock("brown_grated_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> RED_GRATED_ALUMINIUM_BLOCK = registerBlock("red_grated_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> ORANGE_GRATED_ALUMINIUM_BLOCK = registerBlock("orange_grated_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> YELLOW_GRATED_ALUMINIUM_BLOCK = registerBlock("yellow_grated_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> LIME_GRATED_ALUMINIUM_BLOCK = registerBlock("lime_grated_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> GREEN_GRATED_ALUMINIUM_BLOCK = registerBlock("green_grated_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> CYAN_GRATED_ALUMINIUM_BLOCK = registerBlock("cyan_grated_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> LIGHT_BLUE_GRATED_ALUMINIUM_BLOCK = registerBlock("light_blue_grated_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> BLUE_GRATED_ALUMINIUM_BLOCK = registerBlock("blue_grated_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> PURPLE_GRATED_ALUMINIUM_BLOCK = registerBlock("purple_grated_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> MAGENTA_GRATED_ALUMINIUM_BLOCK = registerBlock("magenta_grated_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> PINK_GRATED_ALUMINIUM_BLOCK = registerBlock("pink_grated_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+
+    //Slatted
+    public static final DeferredBlock<Block> SLATTED_ALUMINIUM_BLOCK = registerBlock("slatted_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> LIGHT_GRAY_SLATTED_ALUMINIUM_BLOCK = registerBlock("light_gray_slatted_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> GRAY_SLATTED_ALUMINIUM_BLOCK = registerBlock("gray_slatted_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> BLACK_SLATTED_ALUMINIUM_BLOCK = registerBlock("black_slatted_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> BROWN_SLATTED_ALUMINIUM_BLOCK = registerBlock("brown_slatted_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> RED_SLATTED_ALUMINIUM_BLOCK = registerBlock("red_slatted_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> ORANGE_SLATTED_ALUMINIUM_BLOCK = registerBlock("orange_slatted_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> YELLOW_SLATTED_ALUMINIUM_BLOCK = registerBlock("yellow_slatted_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> LIME_SLATTED_ALUMINIUM_BLOCK = registerBlock("lime_slatted_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> GREEN_SLATTED_ALUMINIUM_BLOCK = registerBlock("green_slatted_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> CYAN_SLATTED_ALUMINIUM_BLOCK = registerBlock("cyan_slatted_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> LIGHT_BLUE_SLATTED_ALUMINIUM_BLOCK = registerBlock("light_blue_slatted_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> BLUE_SLATTED_ALUMINIUM_BLOCK = registerBlock("blue_slatted_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> PURPLE_SLATTED_ALUMINIUM_BLOCK = registerBlock("purple_slatted_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> MAGENTA_SLATTED_ALUMINIUM_BLOCK = registerBlock("magenta_slatted_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
+            )
+    );
+    public static final DeferredBlock<Block> PINK_SLATTED_ALUMINIUM_BLOCK = registerBlock("pink_slatted_aluminium_block",
+            ()-> new Block(BlockBehaviour.Properties.of()
+                    .strength(2f)
+                    .sound(SoundType.METAL)
             )
     );
 

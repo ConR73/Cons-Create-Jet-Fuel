@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "conscreatejetfuel:slatted_aluminium_block",
+    "conscreatejetfuel:light_gray_slatted_aluminium_block",
+    "conscreatejetfuel:gray_slatted_aluminium_block",
+    "conscreatejetfuel:black_slatted_aluminium_block",
+    "conscreatejetfuel:brown_slatted_aluminium_block",
+    "conscreatejetfuel:red_slatted_aluminium_block",
+    "conscreatejetfuel:orange_slatted_aluminium_block",
+    "conscreatejetfuel:yellow_slatted_aluminium_block",
+    "conscreatejetfuel:lime_slatted_aluminium_block",
+    "conscreatejetfuel:green_slatted_aluminium_block",
+    "conscreatejetfuel:cyan_slatted_aluminium_block",
+    "conscreatejetfuel:light_blue_slatted_aluminium_block",
+    "conscreatejetfuel:blue_slatted_aluminium_block",
+    "conscreatejetfuel:purple_slatted_aluminium_block",
+    "conscreatejetfuel:magenta_slatted_aluminium_block",
+    "conscreatejetfuel:pink_slatted_aluminium_block"
+  ]
+}

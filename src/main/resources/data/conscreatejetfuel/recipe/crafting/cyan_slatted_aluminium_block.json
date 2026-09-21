@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "conscreatejetfuel:slatted_aluminium_block"
+    },
+    "B": {
+      "item": "minecraft:cyan_dye"
+    }
+  },
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "result": {
+    "count": 8,
+    "id": "conscreatejetfuel:cyan_slatted_aluminium_block"
+  }
+}

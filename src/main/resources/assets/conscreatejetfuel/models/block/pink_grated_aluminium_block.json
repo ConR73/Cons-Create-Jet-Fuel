@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "conscreatejetfuel:block/pink_grated_aluminium_block"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:sand"
+    },
+    "B": {
+      "item": "minecraft:yellow_dye"
+    },
+    "C": {
+      "item": "minecraft:black_dye"
+    },
+    "D": {
+      "item": "minecraft:gravel"
+    },
+    "E": {
+      "item": "minecraft:water_bucket"
+    }
+  },
+  "pattern": [
+    "AAA",
+    "BEC",
+    "DDD"
+  ],
+  "result": {
+    "count": 8,
+    "id": "conscreatejetfuel:hazard_block"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "createmetallurgy:dirty_gold_dust"
+    }
+  ],
+  "results": [
+    {
+      "id": "createmetallurgy:gold_dust"
+    },
+    {
+      "chance": 0.3,
+      "id": "minecraft:quartz"
+    },
+    {
+      "chance": 0.05,
+      "id": "createpropulsion:platinum_nugget"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "conscreatejetfuel:grated_aluminium_block"
+    },
+    "B": {
+      "item": "minecraft:magenta_dye"
+    }
+  },
+  "pattern": [
+    "AAA",
+    "ABA",
+    "AAA"
+  ],
+  "result": {
+    "count": 8,
+    "id": "conscreatejetfuel:magenta_grated_aluminium_block"
+  }
+}
